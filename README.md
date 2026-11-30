@@ -48,7 +48,7 @@ Research-grade iNaturalist observations with Creative Commons-licensed photos, r
 | `inat_pull.py` | Queries iNaturalist for both species (one row per photo) and downloads a reproducible random sample of photos. |
 | `blind.py` | Copies selected photos into one folder under random codes in shuffled order and writes the code-to-species key separately. |
 | `analyze_final.py` | Final analysis of both rounds: per-individual ratios, repeatability (ICC, Bland–Altman, class changes), logistic-regression threshold, test-set evaluation with bootstrapped CIs, and all figures. |
-| `data/inat_photos.csv` | Metadata for all licensed photos returned by the regional query. |
+| `data/inat_photos.csv` | Metadata for all licensed photos returned by the regional query figures and summary tables report only regional locality; the metadata file links to public iNaturalist records. |
 | `data/round1.csv`, `data/round2.csv` | Fiji Results tables for each round (band lengths in pixels, labeled by blinded code). |
 | `data/key_round1.csv`, `data/key_round2.csv` | Code-to-species/set keys for each round. |
 | `data/Round_1_Photo_Exclusions.md`, `data/Round_2_Photo_Exclusions.txt` | Codes excluded in each round and the reason for each. |
