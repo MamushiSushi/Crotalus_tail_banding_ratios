@@ -1,7 +1,7 @@
 """
-Blind tail crops for measurement.
+Blind photos for measurement.
 
-Expected input layout (crop each photo to the tail only first):
+Expected input layout (uncropped photos, one per individual):
     crops/
       measurement/Crotalus_atrox/*.jpg
       measurement/Crotalus_scutulatus/*.jpg
@@ -9,18 +9,19 @@ Expected input layout (crop each photo to the tail only first):
       test/Crotalus_scutulatus/*.jpg
 
 Usage:
-    python blind.py round1                      # all crops -> blind/round1/  (codes A001...)
-    python blind.py round2                      # all crops again, NEW codes  (codes B001...)
+    python blind.py round1                      # all photos -> blind/round1/  (codes A001...)
+    python blind.py round2                      # all photos again, NEW codes  (codes B001...)
     python blind.py round2 --fraction 0.5       # or a random half
 
 Outputs:
     blind/roundN/<code>.jpg          images to measure (no species, set, or obs ID in the name)
-    blind/roundN_measurements.csv    sheet to fill in, rows already in random order
+    blind/roundN_measurements.csv    optional blank sheet (not used in this project)
     keys/key_roundN.csv              code -> species/set/original file  (DON'T OPEN until done)
 
-Measure in the order the sheet lists. In Fiji: straight-line tool, press M for each band
-(light1, dark1, light2, dark2, light3, dark3 from the rattle forward), copy the lengths into
-the sheet. Units don't matter (pixels are fine) because only the ratio is used.
+Protocol used: open images in code order in Fiji (Analyze > Set Measurements > Display label),
+measure the 3 complete light bands nearest the rattle, then the 3 complete dark bands (2+2 if
+fewer), with the straight-line tool, pressing M after each; save the Results table as CSV.
+Units don't matter (pixels are fine) because only the ratio is used.
 """
 import argparse
 import csv
