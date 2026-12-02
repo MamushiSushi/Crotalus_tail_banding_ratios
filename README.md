@@ -48,7 +48,7 @@ Research-grade iNaturalist observations with Creative Commons-licensed photos, r
 | `inat_pull.py` | Queries iNaturalist for both species (one row per photo) and downloads a reproducible random sample of photos. |
 | `blind.py` | Copies selected photos into one folder under random codes in shuffled order and writes the code-to-species key separately. |
 | `analyze_final.py` | Final analysis of both rounds: per-individual ratios, repeatability (ICC, Bland–Altman, class changes), logistic-regression threshold, test-set evaluation with bootstrapped CIs, and all figures. |
-| `data/inat_photos.csv` | Metadata for all licensed photos returned by the regional query figures and summary tables report only regional locality; the metadata file links to public iNaturalist records. |
+| `data/inat_photos.csv` | Metadata for all licensed photos returned by the regional query. Figures and summary tables report only regional locality; the metadata file links to public iNaturalist records. |
 | `data/round1.csv`, `data/round2.csv` | Fiji Results tables for each round (band lengths in pixels, labeled by blinded code). |
 | `data/key_round1.csv`, `data/key_round2.csv` | Code-to-species/set keys for each round. |
 | `data/Round_1_Photo_Exclusions.md`, `data/Round_2_Photo_Exclusions.txt` | Codes excluded in each round and the reason for each. |
@@ -160,10 +160,16 @@ Only Creative Commons-licensed photos are used, with attribution retained. Local
 
 ## References
 
-- Bland, J. M., & Altman, D. G. (1986). Statistical methods for assessing agreement between two methods of clinical measurement. *The Lancet, 327*(8476), 307–310.
+- Bartlett, R. D., & Bartlett, P. P. (2013). *New Mexico's reptiles and amphibians: A field guide.* University of New Mexico Press.
+- Bland, J. M., & Altman, D. G. (1986). Statistical methods for assessing agreement between two methods of clinical measurement. *The Lancet, 327*(8476), 307–310. https://doi.org/10.1016/S0140-6736(86)90837-8
 - Cardwell, M. D., Massey, D. J., Smelski, G., & Wüster, W. (2022). Mohave rattlesnake (*Crotalus scutulatus*) identification revisited. *Wilderness & Environmental Medicine, 33*(2), 210–218. https://doi.org/10.1016/j.wem.2022.01.003
+- Cook, J. (2026). *pyinaturalist* (Version 0.21.1) [Computer software]. https://github.com/pyinat/pyinaturalist
+- Dixon, J. R., & Werler, J. E. (2005). *Texas snakes: A field guide* (1st field guide ed.). University of Texas Press.
 - Ernst, C. H., & Ernst, E. M. (2003). *Snakes of the United States and Canada.* Smithsonian Books.
-- iNaturalist. (2026). Research-grade observations of *Crotalus atrox* and *C. scutulatus*, Trans-Pecos ecoregion (place_id 79259). Retrieved November 14, 2026, from https://www.inaturalist.org
-- Koo, T. K., & Li, M. Y. (2016). A guideline of selecting and reporting intraclass correlation coefficients for reliability research. *Journal of Chiropractic Medicine, 15*(2), 155–163.
-- Pedregosa, F., et al. (2011). Scikit-learn: Machine learning in Python. *Journal of Machine Learning Research, 12*, 2825–2830.
-- Schindelin, J., et al. (2012). Fiji: An open-source platform for biological-image analysis. *Nature Methods, 9*(7), 676–682.
+- iNaturalist. (n.d.). *Research-grade observations of Crotalus atrox and Crotalus scutulatus from the Trans-Pecos ecoregion (place_id 79259)* [Data set]. iNaturalist API. Retrieved November 14, 2026.
+- Koo, T. K., & Li, M. Y. (2016). A guideline of selecting and reporting intraclass correlation coefficients for reliability research. *Journal of Chiropractic Medicine, 15*(2), 155–163. https://doi.org/10.1016/j.jcm.2016.02.012
+- Pedregosa, F., Varoquaux, G., Gramfort, A., Michel, V., Thirion, B., Grisel, O., Blondel, M., Prettenhofer, P., Weiss, R., Dubourg, V., Vanderplas, J., Passos, A., Cournapeau, D., Brucher, M., Perrot, M., & Duchesnay, É. (2011). Scikit-learn: Machine learning in Python. *Journal of Machine Learning Research, 12*, 2825–2830.
+- Rorabaugh, J. C., & Lemos-Espinal, J. A. (2016). *A field guide to the amphibians and reptiles of Sonora, Mexico.* ECO Herpetological Publishing and Distribution.
+- Schindelin, J., Arganda-Carreras, I., Frise, E., Kaynig, V., Longair, M., Pietzsch, T., Preibisch, S., Rueden, C., Saalfeld, S., Schmid, B., Tinevez, J.-Y., White, D. J., Hartenstein, V., Eliceiri, K., Tomancak, P., & Cardona, A. (2012). Fiji: An open-source platform for biological-image analysis. *Nature Methods, 9*(7), 676–682. https://doi.org/10.1038/nmeth.2019
+- Stebbins, R. C., & McGinnis, S. M. (2012). *Field guide to amphibians and reptiles of California* (Rev. ed.). University of California Press.
+- Youden, W. J. (1950). Index for rating diagnostic tests. *Cancer, 3*(1), 32–35.
