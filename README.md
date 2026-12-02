@@ -12,7 +12,7 @@
 
 ## Project Overview
 
-Field guides commonly separate *C. scutulatus* from *C. atrox* by tail banding: light bands roughly twice as wide as the dark bands in *C. scutulatus*, and about equal in *C. atrox*. Cardwell et al. (2022) argue that this character is highly variable and overemphasized, but the ratio has not been measured across a large sample. This project measures light and dark band widths from iNaturalist photographs under blinded, repeated conditions and tests how well the light:dark ratio classifies individuals whose species was confirmed independently from head characters.
+Field guides commonly separate *C. scutulatus* from *C. atrox* by tail banding: light bands roughly twice as wide as the dark bands in *C. scutulatus*, and about equal in *C. atrox*  (Bartlett & Bartlett, 2013; Dixon & Werler, 2005). Cardwell et al. (2022) argue that this character is highly variable and overemphasized, but the ratio has not been measured across a large sample. This project measures light and dark band widths from iNaturalist photographs under blinded, repeated conditions and tests how well the light:dark ratio classifies individuals whose species was confirmed independently from head characters.
 
 ## Research Questions
 
