@@ -28,7 +28,7 @@ Research-grade iNaturalist observations with Creative Commons-licensed photos, r
 | Research-grade observations (Trans-Pecos) | 2,372 | 607 |
 | Licensed photos in those observations | 3,427 | 914 |
 | Measurement set (iNaturalist identification) | 75 | 75 |
-| Test set (species confirmed from head characters) | 25 | 25 |
+| Test set (species confirmed from multiple diagnostic traits) | 25 (22 measured in both rounds) | 25 (23 measured in both rounds) |
 | Measured in Round 1 | 90 | 91 |
 | Measured in Round 2 | 86 | 86 |
 | **Measured in both rounds (final analysis)** | **84** | **85** |
