@@ -8,7 +8,7 @@
 - **Instructor:** Dr. Jeffery Demuth
 - **Author:** R. Reed McClure (individual project)
 - **Semester:** Fall 2026
-- **Status:** Both blinded measurement rounds and the final analysis are complete; final report and presentation in preparation.
+- **Status:** Complete: both blinded measurement rounds, the final analysis, the final report and the presentation were completed for the December 1, 2026 submission.
 
 ## Project Overview
 
@@ -147,11 +147,11 @@ Individual band widths were measured very consistently, but the ratio was only m
 - [x] Repeatability analysis (ICC, Bland–Altman, % changing class)
 - [x] Final classification analysis and figures
 - [x] Draft report
+- [x] Final report and presentation
 
-**Remaining**
-- [ ] Time permitting: zero-shot multimodal LLM on the test set
-- [ ] Final report and presentation
-
+**Future work**
+- Zero-shot multimodal LLM comparison on the test set (not completed)
+- Standardized high-resolution images, multiple observers, and models combining tail ratio with head characters
 ## AI Use and Reproducibility
 
 Claude (Anthropic) was used to refine the project design, write and debug the retrieval, blinding, duplicate-check and analysis scripts, troubleshoot Colab and Fiji, and draft documentation. Scripts were tested on dummy data before use, and outputs were checked against the data (species counts, folder counts, zero duplicates, row counts per image, light/dark brightness checks, and consistency of the Round 2 key with Round 1). All measurements were made by the author. Details are in `ai_usage.md`.
