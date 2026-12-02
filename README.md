@@ -154,7 +154,7 @@ Individual band widths were measured very consistently, but the ratio was only m
 - Standardized high-resolution images, multiple observers, and models combining tail ratio with head characters
 ## AI Use and Reproducibility
 
-Claude (Anthropic) was used to refine the project design, write and debug the retrieval, blinding, duplicate-check and analysis scripts, troubleshoot Colab and Fiji, and draft documentation. Scripts were tested on dummy data before use, and outputs were checked against the data (species counts, folder counts, zero duplicates, row counts per image, light/dark brightness checks, and consistency of the Round 2 key with Round 1). All measurements were made by the author. Details are in `ai_usage.md`.
+Claude (Anthropic) and ChatGPT (OpenAI, for editing) were used to refine the project design, write and debug the retrieval, blinding, duplicate-check and analysis scripts, troubleshoot Colab and Fiji, and draft documentation. Scripts were tested on dummy data before use, and outputs were checked against the data (species counts, folder counts, zero duplicates, row counts per image, light/dark brightness checks, and consistency of the Round 2 key with Round 1). All measurements were made by the author. Details are in `ai_usage.md`.
 
 Only Creative Commons-licensed photos are used, with attribution retained. Localities are reported only at the regional level, and observer usernames are not published in figures or tables.
 
