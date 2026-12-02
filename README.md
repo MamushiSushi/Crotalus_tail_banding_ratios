@@ -166,7 +166,7 @@ Only Creative Commons-licensed photos are used, with attribution retained. Local
 - Cook, J. (2026). *pyinaturalist* (Version 0.21.1) [Computer software]. https://github.com/pyinat/pyinaturalist
 - Dixon, J. R., & Werler, J. E. (2005). *Texas snakes: A field guide* (1st field guide ed.). University of Texas Press.
 - Ernst, C. H., & Ernst, E. M. (2003). *Snakes of the United States and Canada.* Smithsonian Books.
-- iNaturalist. (n.d.). *Research-grade observations of Crotalus atrox and Crotalus scutulatus from the Trans-Pecos ecoregion (place_id 79259)* [Data set]. iNaturalist API. Retrieved November 14, 2026.
+- iNaturalist. (n.d.). *Research-grade observations of Crotalus atrox and Crotalus scutulatus from the Trans-Pecos ecoregion (place_id 79259)*. iNaturalist API. Retrieved November 14, 2026.
 - Koo, T. K., & Li, M. Y. (2016). A guideline of selecting and reporting intraclass correlation coefficients for reliability research. *Journal of Chiropractic Medicine, 15*(2), 155–163. https://doi.org/10.1016/j.jcm.2016.02.012
 - Pedregosa, F., Varoquaux, G., Gramfort, A., Michel, V., Thirion, B., Grisel, O., Blondel, M., Prettenhofer, P., Weiss, R., Dubourg, V., Vanderplas, J., Passos, A., Cournapeau, D., Brucher, M., Perrot, M., & Duchesnay, É. (2011). Scikit-learn: Machine learning in Python. *Journal of Machine Learning Research, 12*, 2825–2830.
 - Rorabaugh, J. C., & Lemos-Espinal, J. A. (2016). *A field guide to the amphibians and reptiles of Sonora, Mexico.* ECO Herpetological Publishing and Distribution.
